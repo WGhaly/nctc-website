@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1733600000001",
+    "title": "AI-Powered Diagnostics",
+    "description": "Machine learning platform for early disease detection using medical imaging",
+    "trl": 7,
+    "commercializationScore": 85,
+    "marketReadiness": 78,
+    "businessCaseScore": 92,
+    "institution": "Cairo University",
+    "cluster": "Health & Life Sciences",
+    "contactEmail": "research@cu.edu.eg",
+    "createdAt": "2024-12-07T10:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "1733600000002",
+    "title": "Sustainable Water Filter",
+    "description": "Low-cost water purification system using locally sourced materials",
+    "trl": 6,
+    "commercializationScore": 72,
+    "marketReadiness": 68,
+    "businessCaseScore": 81,
+    "institution": "Alexandria University",
+    "cluster": "Agriculture & Environment",
+    "contactEmail": "otc@alexu.edu.eg",
+    "createdAt": "2024-12-06T14:30:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "1733600000003",
+    "title": "IoT Smart Agriculture",
+    "description": "Sensor network for precision farming and crop optimization",
+    "trl": 8,
+    "commercializationScore": 90,
+    "marketReadiness": 85,
+    "businessCaseScore": 88,
+    "institution": "Ain Shams University",
+    "cluster": "Agriculture & Environment",
+    "contactEmail": "innovation@asu.edu.eg",
+    "createdAt": "2024-12-05T09:15:00.000Z",
+    "status": "active"
+  }
+]
