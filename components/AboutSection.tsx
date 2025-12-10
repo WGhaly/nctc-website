@@ -17,11 +17,10 @@ export default function AboutSection() {
       y: 0,
       transition: {
         delay: i * 0.2,
-        duration: 0.6,
-        ease: "easeOut"
+        duration: 0.6
       }
     })
-  }
+  } as const
 
   const cards = [
     {
