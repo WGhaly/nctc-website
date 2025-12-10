@@ -1,3 +1,5 @@
+'use client'
+
 import Footer from '@/components/Footer'
 import ContactForm from '@/app/contact/form'
 
